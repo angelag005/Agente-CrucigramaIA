@@ -1,5 +1,5 @@
 {
-    "tema_principal": "Bases de Datos Relacionales",
+    "tema_principal": "Bases de Datos y Sistemas Relacionales",
     "filas": 31,
     "columnas": 15,
     "cuadricula_vacia": [
@@ -1592,7 +1592,7 @@
     "palabras": [
         {
             "termino": "Registros",
-            "definicion": "Un conjunto de información relacionada.",
+            "definicion": "Un conjunto de información específica sobre un objeto o persona.",
             "numero": 1,
             "fila": 0,
             "columna": 12,
@@ -1600,7 +1600,7 @@
         },
         {
             "termino": "Campos",
-            "definicion": "Un conjunto de datos que se almacenan en una tabla.",
+            "definicion": "Un campo es una unidad de información específica dentro de un registro.",
             "numero": 2,
             "fila": 4,
             "columna": 7,
@@ -1608,7 +1608,7 @@
         },
         {
             "termino": "Tablas",
-            "definicion": "Un conjunto de registros organizados en filas y columnas.",
+            "definicion": "Un conjunto de registros organizados en una estructura rectangular.",
             "numero": 3,
             "fila": 8,
             "columna": 7,
@@ -1616,7 +1616,7 @@
         },
         {
             "termino": "Bases de Datos",
-            "definicion": "Un conjunto de datos organizados y accesibles de manera estructurada.",
+            "definicion": "Un conjunto de datos organizados y accesibles para un propósito específico.",
             "numero": 4,
             "fila": 8,
             "columna": 9,
@@ -1624,7 +1624,7 @@
         },
         {
             "termino": "SQL",
-            "definicion": "Un lenguaje de consulta de bases de datos.",
+            "definicion": "Un lenguaje de consulta de bases de datos relacionales.",
             "numero": 5,
             "fila": 10,
             "columna": 9,
@@ -1632,7 +1632,7 @@
         },
         {
             "termino": "Relaciones",
-            "definicion": "La interconexión entre diferentes tablas.",
+            "definicion": "Un conjunto de registros relacionados entre sí.",
             "numero": 6,
             "fila": 19,
             "columna": 0,
@@ -1640,7 +1640,7 @@
         },
         {
             "termino": "Clave Foránea",
-            "definicion": "Un campo o conjunto de campos que se refiere a la clave primaria de otra tabla.",
+            "definicion": "Un campo que apunta a la clave primaria de otra tabla.",
             "numero": 7,
             "fila": 19,
             "columna": 4,
@@ -1648,7 +1648,7 @@
         },
         {
             "termino": "Clave Primaria",
-            "definicion": "Un campo o conjunto de campos que identifica a un registro.",
+            "definicion": "Un campo que identifica un registro único en una tabla.",
             "numero": 8,
             "fila": 30,
             "columna": 2,
@@ -1656,15 +1656,15 @@
         }
     ],
     "pistas_horizontales": [
-        "8. Un campo o conjunto de campos que identifica a un registro.",
-        "6. La interconexión entre diferentes tablas.",
-        "3. Un conjunto de registros organizados en filas y columnas.",
-        "2. Un conjunto de datos que se almacenan en una tabla.",
-        "5. Un lenguaje de consulta de bases de datos."
+        "8. Un campo que identifica un registro único en una tabla.",
+        "6. Un conjunto de registros relacionados entre sí.",
+        "3. Un conjunto de registros organizados en una estructura rectangular.",
+        "2. Un campo es una unidad de información específica dentro de un registro.",
+        "5. Un lenguaje de consulta de bases de datos relacionales."
     ],
     "pistas_verticales": [
-        "7. Un campo o conjunto de campos que se refiere a la clave primaria de otra tabla.",
-        "4. Un conjunto de datos organizados y accesibles de manera estructurada.",
-        "1. Un conjunto de información relacionada."
+        "7. Un campo que apunta a la clave primaria de otra tabla.",
+        "4. Un conjunto de datos organizados y accesibles para un propósito específico.",
+        "1. Un conjunto de información específica sobre un objeto o persona."
     ]
 }

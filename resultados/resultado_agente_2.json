@@ -1,45 +1,45 @@
 {
-    "tema_principal": "Bases de Datos Relacionales",
+    "tema_principal": "Bases de Datos y Sistemas Relacionales",
     "nivel_dificultad": "basico",
     "conceptos": [
         {
             "termino": "Bases de Datos",
-            "definicion": "Un conjunto de datos organizados y accesibles de manera estructurada.",
+            "definicion": "Un conjunto de datos organizados y accesibles para un propósito específico.",
             "dificultad": "basico"
         },
         {
             "termino": "Tablas",
-            "definicion": "Un conjunto de registros organizados en filas y columnas.",
+            "definicion": "Un conjunto de registros organizados en una estructura rectangular.",
             "dificultad": "basico"
         },
         {
             "termino": "Registros",
-            "definicion": "Un conjunto de información relacionada.",
+            "definicion": "Un conjunto de información específica sobre un objeto o persona.",
             "dificultad": "basico"
         },
         {
             "termino": "Campos",
-            "definicion": "Un conjunto de datos que se almacenan en una tabla.",
+            "definicion": "Un campo es una unidad de información específica dentro de un registro.",
             "dificultad": "basico"
         },
         {
             "termino": "Clave Primaria",
-            "definicion": "Un campo o conjunto de campos que identifica a un registro.",
+            "definicion": "Un campo que identifica un registro único en una tabla.",
             "dificultad": "basico"
         },
         {
             "termino": "Clave Foránea",
-            "definicion": "Un campo o conjunto de campos que se refiere a la clave primaria de otra tabla.",
+            "definicion": "Un campo que apunta a la clave primaria de otra tabla.",
             "dificultad": "basico"
         },
         {
             "termino": "Relaciones",
-            "definicion": "La interconexión entre diferentes tablas.",
+            "definicion": "Un conjunto de registros relacionados entre sí.",
             "dificultad": "basico"
         },
         {
             "termino": "SQL",
-            "definicion": "Un lenguaje de consulta de bases de datos.",
+            "definicion": "Un lenguaje de consulta de bases de datos relacionales.",
             "dificultad": "basico"
         }
     ]
