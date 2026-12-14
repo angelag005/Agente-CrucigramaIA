@@ -1,0 +1,26 @@
+{
+    "tema_principal": "Bases de Datos Relacionales",
+    "resumen": "Este contenido se centra en las bases de datos relacionales, explicando sus características, estructuras y métodos de consulta.",
+    "conceptos": [
+        "Bases de Datos",
+        "Tablas",
+        "Registros",
+        "Campos",
+        "Clave Primaria",
+        "Clave Foránea",
+        "Relaciones",
+        "SQL",
+        "Sistemas de Gestión de Base de Datos (DBMS)",
+        "Columnas y Filas",
+        "Sistema de Columnas y Filas",
+        "Acceso Simultáneo",
+        "Seguridad de Acceso",
+        "Modelos de Base de Datos",
+        "Modelo de Base de Datos estático",
+        "Modelo de Base de Datos dinámica",
+        "Bases de Datos Bibliográficas",
+        "Bases de Datos de Texto Completo",
+        "Bases de Datos Directorios",
+        "Bases de Datos Especializadas"
+    ]
+}
