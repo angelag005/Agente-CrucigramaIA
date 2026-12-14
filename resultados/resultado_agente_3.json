@@ -1592,7 +1592,7 @@
     "palabras": [
         {
             "termino": "Registros",
-            "definicion": "Un conjunto de información específica sobre un objeto o persona.",
+            "definicion": "Un conjunto de datos individuales en una tabla, representando una unidad de información.",
             "numero": 1,
             "fila": 0,
             "columna": 12,
@@ -1600,7 +1600,7 @@
         },
         {
             "termino": "Campos",
-            "definicion": "Un campo es una unidad de información específica dentro de un registro.",
+            "definicion": "Un campo es una columna en una tabla que contiene información específica sobre un registro.",
             "numero": 2,
             "fila": 4,
             "columna": 7,
@@ -1608,7 +1608,7 @@
         },
         {
             "termino": "Tablas",
-            "definicion": "Un conjunto de registros organizados en una estructura rectangular.",
+            "definicion": "Un conjunto de datos organizados en filas y columnas, donde cada fila representa un registro y cada columna representa un campo.",
             "numero": 3,
             "fila": 8,
             "columna": 7,
@@ -1616,7 +1616,7 @@
         },
         {
             "termino": "Bases de Datos",
-            "definicion": "Un conjunto de datos organizados y accesibles para un propósito específico.",
+            "definicion": "Un conjunto de datos organizados y estructurados para ser accesibles y utilizables por un sistema informático.",
             "numero": 4,
             "fila": 8,
             "columna": 9,
@@ -1624,7 +1624,7 @@
         },
         {
             "termino": "SQL",
-            "definicion": "Un lenguaje de consulta de bases de datos relacionales.",
+            "definicion": "Un lenguaje de consulta de bases de datos utilizado para realizar operaciones en una base de datos.",
             "numero": 5,
             "fila": 10,
             "columna": 9,
@@ -1632,7 +1632,7 @@
         },
         {
             "termino": "Relaciones",
-            "definicion": "Un conjunto de registros relacionados entre sí.",
+            "definicion": "Una relación es la interrelación entre dos o más tablas, donde un registro en una tabla se refiere a un registro en otra tabla.",
             "numero": 6,
             "fila": 19,
             "columna": 0,
@@ -1640,7 +1640,7 @@
         },
         {
             "termino": "Clave Foránea",
-            "definicion": "Un campo que apunta a la clave primaria de otra tabla.",
+            "definicion": "Una clave foránea es un campo en una tabla que se refiere a la clave primaria de otra tabla.",
             "numero": 7,
             "fila": 19,
             "columna": 4,
@@ -1648,7 +1648,7 @@
         },
         {
             "termino": "Clave Primaria",
-            "definicion": "Un campo que identifica un registro único en una tabla.",
+            "definicion": "Una clave primaria es un campo o conjunto de campos que se utiliza para identificar a un registro en una tabla.",
             "numero": 8,
             "fila": 30,
             "columna": 2,
@@ -1656,15 +1656,15 @@
         }
     ],
     "pistas_horizontales": [
-        "8. Un campo que identifica un registro único en una tabla.",
-        "6. Un conjunto de registros relacionados entre sí.",
-        "3. Un conjunto de registros organizados en una estructura rectangular.",
-        "2. Un campo es una unidad de información específica dentro de un registro.",
-        "5. Un lenguaje de consulta de bases de datos relacionales."
+        "8. Una clave primaria es un campo o conjunto de campos que se utiliza para identificar a un registro en una tabla.",
+        "6. Una relación es la interrelación entre dos o más tablas, donde un registro en una tabla se refiere a un registro en otra tabla.",
+        "3. Un conjunto de datos organizados en filas y columnas, donde cada fila representa un registro y cada columna representa un campo.",
+        "2. Un campo es una columna en una tabla que contiene información específica sobre un registro.",
+        "5. Un lenguaje de consulta de bases de datos utilizado para realizar operaciones en una base de datos."
     ],
     "pistas_verticales": [
-        "7. Un campo que apunta a la clave primaria de otra tabla.",
-        "4. Un conjunto de datos organizados y accesibles para un propósito específico.",
-        "1. Un conjunto de información específica sobre un objeto o persona."
+        "7. Una clave foránea es un campo en una tabla que se refiere a la clave primaria de otra tabla.",
+        "4. Un conjunto de datos organizados y estructurados para ser accesibles y utilizables por un sistema informático.",
+        "1. Un conjunto de datos individuales en una tabla, representando una unidad de información."
     ]
 }

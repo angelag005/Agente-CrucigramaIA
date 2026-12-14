@@ -1,6 +1,6 @@
 {
     "tema_principal": "Bases de Datos y Sistemas Relacionales",
-    "resumen": "Este contenido se centra en la definición y conceptos clave de bases de datos relacionales, incluyendo tablas, registros, campos, clave primaria y foránea, relaciones, SQL, y sistemas de gestión de bases de datos (DBMS). También se aborda la clasificación de bases de datos y sus características.",
+    "resumen": "Este contenido se centra en las bases de datos relacionales y sus características, incluyendo conceptos como tablas, registros, campos, clave primaria y foránea, relaciones, SQL, y sistemas de gestión de bases de datos (DBMS). También se aborda la preservación de datos y la clasificación de bases de datos según su contenido y naturaleza de información.",
     "conceptos": [
         "Bases de datos",
         "Tablas",
@@ -11,7 +11,6 @@
         "Relaciones",
         "SQL",
         "Sistemas de gestión de bases de datos (DBMS)",
-        "Modelos de bases de datos",
         "Bases de datos estáticas",
         "Bases de datos dinámicas",
         "Bases de datos bibliográficas",
