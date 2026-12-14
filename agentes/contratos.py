@@ -21,3 +21,19 @@ class ResultadoAgente1(BaseModel):
         min_length=1,
         description="Conceptos relevantes encontrados."
     )
+
+
+from typing import Literal
+from pydantic import BaseModel, Field
+
+
+class ConceptoCrucigrama(BaseModel):
+    termino: str = Field(min_length=3)
+    definicion: str = Field(min_length=10)
+    dificultad: Literal["basico", "medio", "avanzado"]
+
+
+class ResultadoAgente2(BaseModel):
+    tema_principal: str
+    nivel_dificultad: Literal["basico", "medio", "avanzado"]
+    conceptos: list[ConceptoCrucigrama] = Field(min_length=1)
