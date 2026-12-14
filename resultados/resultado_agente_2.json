@@ -4,42 +4,42 @@
     "conceptos": [
         {
             "termino": "Bases de Datos",
-            "definicion": "Un conjunto de datos organizados y accesibles para varios usuarios. Son las bases de datos relacionales las que se centran en la estructura y el acceso a los datos.",
+            "definicion": "Un conjunto de datos organizados y accesibles de manera estructurada.",
             "dificultad": "basico"
         },
         {
             "termino": "Tablas",
-            "definicion": "Un conjunto de registros relacionados que se organizan en una estructura rectangular. Las tablas son la base de la estructura de una base de datos relacional.",
+            "definicion": "Un conjunto de registros organizados en filas y columnas.",
             "dificultad": "basico"
         },
         {
             "termino": "Registros",
-            "definicion": "Un conjunto de información relacionada que se almacena en una tabla. Los registros son los elementos individuales de una tabla.",
+            "definicion": "Un conjunto de información relacionada.",
             "dificultad": "basico"
         },
         {
             "termino": "Campos",
-            "definicion": "Las columnas de una tabla que contienen información específica sobre un registro. Los campos son los elementos individuales de un registro.",
+            "definicion": "Un conjunto de datos que se almacenan en una tabla.",
             "dificultad": "basico"
         },
         {
             "termino": "Clave Primaria",
-            "definicion": "Una columna o conjunto de columnas que identifica a un registro en una tabla. La clave primaria es la columna o conjunto de columnas que se usa para la identificación única de un registro.",
+            "definicion": "Un campo o conjunto de campos que identifica a un registro.",
             "dificultad": "basico"
         },
         {
             "termino": "Clave Foránea",
-            "definicion": "Una columna o conjunto de columnas que se relaciona con la clave primaria de otra tabla. La clave foránea es la columna o conjunto de columnas que se usa para establecer la relación entre dos tablas.",
+            "definicion": "Un campo o conjunto de campos que se refiere a la clave primaria de otra tabla.",
             "dificultad": "basico"
         },
         {
             "termino": "Relaciones",
-            "definicion": "Las relaciones entre tablas en una base de datos relacional son las conexiones que establecen la relación entre dos o más tablas. Las relaciones permiten la consulta de datos relacionados.",
+            "definicion": "La interconexión entre diferentes tablas.",
             "dificultad": "basico"
         },
         {
             "termino": "SQL",
-            "definicion": "Un lenguaje de consulta de bases de datos relacionales utilizado para realizar operaciones en una base de datos. SQL es el estándar de consulta de bases de datos relacionales.",
+            "definicion": "Un lenguaje de consulta de bases de datos.",
             "dificultad": "basico"
         }
     ]
