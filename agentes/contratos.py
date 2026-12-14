@@ -73,6 +73,7 @@ class PalabraUbicada(BaseModel):
     ]
 
 
+
 class ResultadoAgente3(BaseModel):
 
     tema_principal: str
@@ -83,6 +84,8 @@ class ResultadoAgente3(BaseModel):
     cuadricula_vacia: list[list[str]]
 
     cuadricula_resuelta: list[list[str]]
+
+    numeracion: list[list[int]]
 
     palabras: list[PalabraUbicada] = Field(
         min_length=1

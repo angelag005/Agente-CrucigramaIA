@@ -261,7 +261,7 @@ def generar_crucigrama(resultado_agente2: ResultadoAgente2):
 
     filas = max_fila - min_fila + 1
     columnas = max_columna - min_columna + 1
-
+    
     # 3. Crear matrices.
     vacia = [
         ["■" for _ in range(columnas)]
@@ -273,6 +273,11 @@ def generar_crucigrama(resultado_agente2: ResultadoAgente2):
         for _ in range(filas)
     ]
 
+    numeracion = [
+        [0 for _ in range(columnas)]
+        for _ in range(filas)
+    ]
+
     for (fila, columna), letra in cuadricula.items():
 
         f = fila - min_fila
@@ -280,6 +285,7 @@ def generar_crucigrama(resultado_agente2: ResultadoAgente2):
 
         vacia[f][c] = "□"
         resuelta[f][c] = letra
+
 
     # 4. Calcular posiciones iniciales y numeración.
     inicios = []
@@ -299,6 +305,9 @@ def generar_crucigrama(resultado_agente2: ResultadoAgente2):
         posicion: numero
         for numero, posicion in enumerate(posiciones, start=1)
     }
+
+    # Registrar la numeración en la cuadrícula.
+    for (fila, columna), numero in numeros.items(): numeracion[fila][columna] = numero
 
     # 5. Construir palabras y pistas.
     palabras_ubicadas = []
@@ -352,5 +361,6 @@ def generar_crucigrama(resultado_agente2: ResultadoAgente2):
         cuadricula_resuelta=resuelta,
         palabras=palabras_ubicadas,
         pistas_horizontales=horizontales,
-        pistas_verticales=verticales
+        pistas_verticales=verticales,
+        numeracion=numeracion
     )
