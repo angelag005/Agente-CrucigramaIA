@@ -1,5 +1,5 @@
 {
-    "tema_principal": "Bases de Datos y Sistemas Relacionales",
+    "tema_principal": "Bases de Datos Relacionales",
     "filas": 31,
     "columnas": 15,
     "cuadricula_vacia": [
@@ -1592,7 +1592,7 @@
     "palabras": [
         {
             "termino": "Registros",
-            "definicion": "Un conjunto de datos individuales en una tabla, representando una unidad de información.",
+            "definicion": "Un conjunto de datos que se almacenan en una base de datos.",
             "numero": 1,
             "fila": 0,
             "columna": 12,
@@ -1600,7 +1600,7 @@
         },
         {
             "termino": "Campos",
-            "definicion": "Un campo es una columna en una tabla que contiene información específica sobre un registro.",
+            "definicion": "Un campo es una unidad de información que se almacena en una base de datos.",
             "numero": 2,
             "fila": 4,
             "columna": 7,
@@ -1608,7 +1608,7 @@
         },
         {
             "termino": "Tablas",
-            "definicion": "Un conjunto de datos organizados en filas y columnas, donde cada fila representa un registro y cada columna representa un campo.",
+            "definicion": "Un conjunto de registros organizados en una estructura rectangular, donde cada fila representa un registro y cada columna representa un campo.",
             "numero": 3,
             "fila": 8,
             "columna": 7,
@@ -1616,7 +1616,7 @@
         },
         {
             "termino": "Bases de Datos",
-            "definicion": "Un conjunto de datos organizados y estructurados para ser accesibles y utilizables por un sistema informático.",
+            "definicion": "Un conjunto de datos organizados y estructurados para ser accesibles y administrados por un sistema informático.",
             "numero": 4,
             "fila": 8,
             "columna": 9,
@@ -1624,7 +1624,7 @@
         },
         {
             "termino": "SQL",
-            "definicion": "Un lenguaje de consulta de bases de datos utilizado para realizar operaciones en una base de datos.",
+            "definicion": "SQL es un lenguaje de programación utilizado para la gestión de bases de datos relacionales.",
             "numero": 5,
             "fila": 10,
             "columna": 9,
@@ -1632,7 +1632,7 @@
         },
         {
             "termino": "Relaciones",
-            "definicion": "Una relación es la interrelación entre dos o más tablas, donde un registro en una tabla se refiere a un registro en otra tabla.",
+            "definicion": "Las relaciones son las conexiones entre las tablas en una base de datos, que permiten la interrelación de datos.",
             "numero": 6,
             "fila": 19,
             "columna": 0,
@@ -1640,7 +1640,7 @@
         },
         {
             "termino": "Clave Foránea",
-            "definicion": "Una clave foránea es un campo en una tabla que se refiere a la clave primaria de otra tabla.",
+            "definicion": "Una clave foránea es un campo o conjunto de campos que se utiliza para referirse a un registro en una tabla relacionada.",
             "numero": 7,
             "fila": 19,
             "columna": 4,
@@ -1657,14 +1657,14 @@
     ],
     "pistas_horizontales": [
         "8. Una clave primaria es un campo o conjunto de campos que se utiliza para identificar a un registro en una tabla.",
-        "6. Una relación es la interrelación entre dos o más tablas, donde un registro en una tabla se refiere a un registro en otra tabla.",
-        "3. Un conjunto de datos organizados en filas y columnas, donde cada fila representa un registro y cada columna representa un campo.",
-        "2. Un campo es una columna en una tabla que contiene información específica sobre un registro.",
-        "5. Un lenguaje de consulta de bases de datos utilizado para realizar operaciones en una base de datos."
+        "6. Las relaciones son las conexiones entre las tablas en una base de datos, que permiten la interrelación de datos.",
+        "3. Un conjunto de registros organizados en una estructura rectangular, donde cada fila representa un registro y cada columna representa un campo.",
+        "2. Un campo es una unidad de información que se almacena en una base de datos.",
+        "5. SQL es un lenguaje de programación utilizado para la gestión de bases de datos relacionales."
     ],
     "pistas_verticales": [
-        "7. Una clave foránea es un campo en una tabla que se refiere a la clave primaria de otra tabla.",
-        "4. Un conjunto de datos organizados y estructurados para ser accesibles y utilizables por un sistema informático.",
-        "1. Un conjunto de datos individuales en una tabla, representando una unidad de información."
+        "7. Una clave foránea es un campo o conjunto de campos que se utiliza para referirse a un registro en una tabla relacionada.",
+        "4. Un conjunto de datos organizados y estructurados para ser accesibles y administrados por un sistema informático.",
+        "1. Un conjunto de datos que se almacenan en una base de datos."
     ]
 }

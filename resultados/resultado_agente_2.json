@@ -1,25 +1,25 @@
 {
-    "tema_principal": "Bases de Datos y Sistemas Relacionales",
+    "tema_principal": "Bases de Datos Relacionales",
     "nivel_dificultad": "basico",
     "conceptos": [
         {
             "termino": "Bases de Datos",
-            "definicion": "Un conjunto de datos organizados y estructurados para ser accesibles y utilizables por un sistema informático.",
+            "definicion": "Un conjunto de datos organizados y estructurados para ser accesibles y administrados por un sistema informático.",
             "dificultad": "basico"
         },
         {
             "termino": "Tablas",
-            "definicion": "Un conjunto de datos organizados en filas y columnas, donde cada fila representa un registro y cada columna representa un campo.",
+            "definicion": "Un conjunto de registros organizados en una estructura rectangular, donde cada fila representa un registro y cada columna representa un campo.",
             "dificultad": "basico"
         },
         {
             "termino": "Registros",
-            "definicion": "Un conjunto de datos individuales en una tabla, representando una unidad de información.",
+            "definicion": "Un conjunto de datos que se almacenan en una base de datos.",
             "dificultad": "basico"
         },
         {
             "termino": "Campos",
-            "definicion": "Un campo es una columna en una tabla que contiene información específica sobre un registro.",
+            "definicion": "Un campo es una unidad de información que se almacena en una base de datos.",
             "dificultad": "basico"
         },
         {
@@ -29,17 +29,17 @@
         },
         {
             "termino": "Clave Foránea",
-            "definicion": "Una clave foránea es un campo en una tabla que se refiere a la clave primaria de otra tabla.",
+            "definicion": "Una clave foránea es un campo o conjunto de campos que se utiliza para referirse a un registro en una tabla relacionada.",
             "dificultad": "basico"
         },
         {
             "termino": "Relaciones",
-            "definicion": "Una relación es la interrelación entre dos o más tablas, donde un registro en una tabla se refiere a un registro en otra tabla.",
+            "definicion": "Las relaciones son las conexiones entre las tablas en una base de datos, que permiten la interrelación de datos.",
             "dificultad": "basico"
         },
         {
             "termino": "SQL",
-            "definicion": "Un lenguaje de consulta de bases de datos utilizado para realizar operaciones en una base de datos.",
+            "definicion": "SQL es un lenguaje de programación utilizado para la gestión de bases de datos relacionales.",
             "dificultad": "basico"
         }
     ]

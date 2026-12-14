@@ -1,21 +1,18 @@
 {
-    "tema_principal": "Bases de Datos y Sistemas Relacionales",
-    "resumen": "Este contenido se centra en las bases de datos relacionales y sus características, incluyendo conceptos como tablas, registros, campos, clave primaria y foránea, relaciones, SQL, y sistemas de gestión de bases de datos (DBMS). También se aborda la preservación de datos y la clasificación de bases de datos según su contenido y naturaleza de información.",
+    "tema_principal": "Bases de Datos Relacionales",
+    "resumen": "Este documento y el podcast abordan la concepto de bases de datos relacionales, destacando su estructura, filas, campos, relaciones, y la utilización de SQL para consultar y actualizar información.",
     "conceptos": [
-        "Bases de datos",
+        "Bases de Datos",
         "Tablas",
         "Registros",
         "Campos",
-        "Clave primaria",
-        "Clave foránea",
+        "Clave Primaria",
+        "Clave Foránea",
         "Relaciones",
         "SQL",
-        "Sistemas de gestión de bases de datos (DBMS)",
-        "Bases de datos estáticas",
-        "Bases de datos dinámicas",
-        "Bases de datos bibliográficas",
-        "Bases de datos de texto completo",
-        "Bases de datos directorios",
-        "Bases de datos especializadas"
+        "Sistemas de Gestión de Base de Datos (DBMS)",
+        "Columnas y Filas",
+        "Modelos de Base de Datos",
+        "Modelos de Base de Datos Dinámicas"
     ]
 }

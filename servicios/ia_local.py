@@ -37,7 +37,7 @@ def generar_texto(prompt):
         respuesta = requests.post(
             OLLAMA_URL,
             json=datos,
-            timeout=180
+            timeout=600
         )
 
         respuesta.raise_for_status()
